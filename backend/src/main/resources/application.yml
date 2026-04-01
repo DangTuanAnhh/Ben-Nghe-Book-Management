@@ -2,7 +2,7 @@ spring:
   datasource:
     url: jdbc:sqlserver://localhost:1433;databaseName=BenNgheBook;encrypt=false;trustServerCertificate=true
     username: sa
-    password: YourPassword123!
+    password: "123456"
     driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
 
   jpa:
